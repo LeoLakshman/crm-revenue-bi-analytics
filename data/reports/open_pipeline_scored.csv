@@ -1,0 +1,249 @@
+opportunity_id,account_id,account_name,region,segment,industry,lead_source,stage_name,amount_usd,discount_pct,exec_sponsor_engaged,meetings_held,sales_cycle_days,created_date,close_date,is_won,is_closed,annual_revenue_usd,nps_score,support_tickets_90d,product_usage_score,tenure_months,is_churned,close_month,win_probability,weighted_pipeline_usd
+OPP-5217,ACC-1104,Global Retail Corp 105,EMEA,Enterprise,SaaS,Partner Referral,Proposal,142869.11,5,1,5,27,2026-07-19,2026-08-15,0,0,125418.84,34,5,67.4,37,1,2026-08-01,0.812,116009.72
+OPP-5215,ACC-1056,Global Retail Corp 57,North America,Enterprise,Manufacturing,Inbound Web,Qualification,144213.52,0,1,3,57,2026-06-25,2026-08-21,0,0,241261.02,17,1,50.1,59,0,2026-08-01,0.573,82634.35
+OPP-5236,ACC-1045,Global Manufacturing Corp 46,North America,Mid-Market,Logistics,Partner Referral,Qualification,84406.73,0,0,7,54,2026-01-21,2026-03-16,0,0,43129.21,-20,7,72.6,32,1,2026-03-01,0.956,80692.83
+OPP-5321,ACC-1109,Global FinTech Corp 110,EMEA,Enterprise,Retail,Inbound Web,Qualification,147370.87,5,0,4,35,2026-07-25,2026-08-29,0,0,194805.05,15,5,82.4,57,1,2026-08-01,0.524,77222.34
+OPP-5135,ACC-1003,Global Manufacturing Corp 4,North America,Mid-Market,Manufacturing,Partner Referral,Prospecting,84456.42,5,1,6,45,2026-05-10,2026-06-24,0,0,60584.0,55,1,60.6,41,0,2026-06-01,0.886,74828.39
+OPP-5238,ACC-1025,Global FinTech Corp 26,LATAM,Enterprise,SaaS,Executive Event,Negotiation,141198.66,0,1,3,47,2026-11-09,2026-12-26,0,0,152008.86,47,2,81.7,51,1,2026-12-01,0.512,72293.71
+OPP-5031,ACC-1075,Global Manufacturing Corp 76,EMEA,Enterprise,Retail,Customer Expansion,Proposal,109680.55,15,1,4,20,2026-10-31,2026-11-20,0,0,216386.46,34,5,100.0,26,0,2026-11-01,0.616,67563.22
+OPP-5241,ACC-1109,Global FinTech Corp 110,EMEA,Enterprise,Retail,Executive Event,Qualification,78755.26,15,1,5,29,2026-05-12,2026-06-10,0,0,194805.05,15,5,82.4,57,1,2026-06-01,0.809,63713.01
+OPP-5157,ACC-1093,Global Manufacturing Corp 94,LATAM,Mid-Market,Logistics,Partner Referral,Qualification,81327.53,0,0,6,31,2026-02-15,2026-03-18,0,0,95707.49,63,5,75.6,16,1,2026-03-01,0.778,63272.82
+OPP-5004,ACC-1034,Global Logistics Corp 35,LATAM,Mid-Market,Manufacturing,Partner Referral,Qualification,82838.68,10,1,5,68,2026-04-10,2026-06-17,0,0,35656.27,70,4,82.4,9,0,2026-06-01,0.748,61963.33
+OPP-5168,ACC-1065,Global SaaS Corp 66,North America,Enterprise,Healthcare,Partner Referral,Prospecting,80781.98,10,1,5,39,2026-08-10,2026-09-18,0,0,167173.91,51,1,71.0,3,0,2026-09-01,0.763,61636.65
+OPP-5402,ACC-1080,Global Retail Corp 81,North America,Mid-Market,Manufacturing,Partner Referral,Prospecting,71025.49,10,1,5,86,2026-02-26,2026-05-23,0,0,72548.56,33,1,90.8,44,0,2026-05-01,0.836,59377.31
+OPP-5170,ACC-1009,Global Manufacturing Corp 10,North America,Enterprise,Healthcare,Outbound SDR,Prospecting,118933.96,10,0,4,83,2026-11-15,2027-02-06,0,0,107533.03,20,7,58.8,28,1,2027-02-01,0.48,57088.3
+OPP-5094,ACC-1102,Global Healthcare Corp 103,North America,Mid-Market,Logistics,Executive Event,Prospecting,81197.6,10,1,5,24,2026-05-15,2026-06-08,0,0,87018.51,79,2,74.2,7,0,2026-06-01,0.691,56107.54
+OPP-5284,ACC-1039,Global Manufacturing Corp 40,APAC,Mid-Market,Manufacturing,Outbound SDR,Qualification,77485.14,0,1,4,53,2026-07-27,2026-09-18,0,0,37747.6,39,2,65.5,29,0,2026-09-01,0.711,55091.93
+OPP-5383,ACC-1016,Global Logistics Corp 17,North America,Enterprise,Healthcare,Executive Event,Proposal,140059.91,10,1,3,92,2026-09-10,2026-12-11,0,0,108359.88,79,1,97.4,14,0,2026-12-01,0.386,54063.13
+OPP-5366,ACC-1025,Global FinTech Corp 26,LATAM,Enterprise,SaaS,Inbound Web,Qualification,135499.07,20,1,3,92,2026-10-10,2027-01-10,0,0,152008.86,47,2,81.7,51,1,2027-01-01,0.377,51083.15
+OPP-5069,ACC-1041,Global SaaS Corp 42,North America,Enterprise,Manufacturing,Outbound SDR,Qualification,151139.79,10,0,4,81,2026-03-22,2026-06-11,0,0,135385.14,65,4,48.6,21,0,2026-06-01,0.337,50934.11
+OPP-5285,ACC-1043,Global FinTech Corp 44,North America,Mid-Market,SaaS,Inbound Web,Proposal,79180.15,0,0,5,78,2026-06-12,2026-08-29,0,0,70486.65,73,7,83.8,50,1,2026-08-01,0.631,49962.67
+OPP-5332,ACC-1009,Global Manufacturing Corp 10,North America,Enterprise,Healthcare,Executive Event,Proposal,77503.86,10,0,5,39,2026-02-18,2026-03-29,0,0,107533.03,20,7,58.8,28,1,2026-03-01,0.641,49679.97
+OPP-5206,ACC-1080,Global Retail Corp 81,North America,Mid-Market,Manufacturing,Customer Expansion,Prospecting,84062.58,0,0,4,107,2026-08-06,2026-11-21,0,0,72548.56,33,1,90.8,44,0,2026-11-01,0.587,49344.73
+OPP-5324,ACC-1051,Global Manufacturing Corp 52,EMEA,Enterprise,Manufacturing,Partner Referral,Proposal,60268.36,0,1,4,113,2026-10-02,2027-01-23,0,0,135375.85,22,10,100.0,34,1,2027-01-01,0.811,48877.64
+OPP-5385,ACC-1111,Global Manufacturing Corp 112,North America,Enterprise,Logistics,Partner Referral,Proposal,116047.22,20,1,3,49,2026-05-25,2026-07-13,0,0,237709.16,19,3,67.4,25,0,2026-07-01,0.41,47579.36
+OPP-5232,ACC-1033,Global Manufacturing Corp 34,EMEA,Mid-Market,Healthcare,Executive Event,Prospecting,54871.9,10,1,5,56,2026-08-27,2026-10-22,0,0,85586.13,25,7,100.0,9,1,2026-10-01,0.842,46202.14
+OPP-5328,ACC-1111,Global Manufacturing Corp 112,North America,Enterprise,Logistics,Inbound Web,Proposal,117187.43,5,1,2,106,2026-07-02,2026-10-16,0,0,237709.16,19,3,67.4,25,0,2026-10-01,0.391,45820.29
+OPP-5243,ACC-1028,Global Logistics Corp 29,APAC,Mid-Market,Healthcare,Executive Event,Prospecting,69134.65,0,0,5,40,2026-03-13,2026-04-22,0,0,100840.51,54,5,69.3,19,0,2026-04-01,0.641,44315.31
+OPP-5209,ACC-1065,Global SaaS Corp 66,North America,Enterprise,Healthcare,Partner Referral,Qualification,97262.75,10,1,3,94,2026-05-21,2026-08-23,0,0,167173.91,51,1,71.0,3,0,2026-08-01,0.444,43184.66
+OPP-5395,ACC-1009,Global Manufacturing Corp 10,North America,Enterprise,Healthcare,Outbound SDR,Qualification,77369.96,0,0,4,66,2026-05-14,2026-07-19,0,0,107533.03,20,7,58.8,28,1,2026-07-01,0.558,43172.44
+OPP-5288,ACC-1103,Global FinTech Corp 104,APAC,Enterprise,SaaS,Inbound Web,Prospecting,111091.9,15,0,4,91,2026-10-24,2027-01-23,0,0,230220.73,46,3,75.8,58,0,2027-01-01,0.388,43103.66
+OPP-5278,ACC-1024,Global Healthcare Corp 25,North America,Mid-Market,Manufacturing,Customer Expansion,Proposal,48633.56,0,1,5,23,2026-09-28,2026-10-21,0,0,95700.34,26,1,100.0,35,0,2026-10-01,0.871,42359.83
+OPP-5074,ACC-1021,Global Manufacturing Corp 22,North America,Mid-Market,SaaS,Inbound Web,Proposal,59793.7,0,1,4,25,2026-01-07,2026-02-01,0,0,76978.7,30,5,53.4,49,1,2026-02-01,0.705,42154.56
+OPP-5411,ACC-1087,Global Manufacturing Corp 88,LATAM,Enterprise,Healthcare,Customer Expansion,Proposal,110283.18,15,0,4,68,2026-10-12,2026-12-19,0,0,113504.85,39,4,67.4,29,0,2026-12-01,0.381,42017.89
+OPP-5112,ACC-1055,Global FinTech Corp 56,North America,Mid-Market,Logistics,Outbound SDR,Proposal,76492.06,5,1,3,104,2026-03-26,2026-07-08,0,0,81939.2,52,5,100.0,36,0,2026-07-01,0.527,40311.32
+OPP-5132,ACC-1037,Global FinTech Corp 38,APAC,Enterprise,Logistics,Outbound SDR,Negotiation,77118.92,5,1,3,39,2026-08-31,2026-10-09,0,0,234797.14,27,5,61.7,31,1,2026-10-01,0.506,39022.17
+OPP-5193,ACC-1107,Global SaaS Corp 108,APAC,Enterprise,Healthcare,Outbound SDR,Proposal,63567.66,0,1,4,34,2026-01-01,2026-02-04,0,0,205237.7,74,1,66.2,10,0,2026-02-01,0.606,38522.0
+OPP-5274,ACC-1114,Global Healthcare Corp 115,North America,Enterprise,FinTech,Inbound Web,Negotiation,144365.23,20,1,3,28,2026-06-09,2026-07-07,0,0,93706.31,77,1,93.1,31,0,2026-07-01,0.266,38401.15
+OPP-5044,ACC-1074,Global Retail Corp 75,North America,Mid-Market,SaaS,Partner Referral,Prospecting,48364.76,5,0,5,118,2026-04-03,2026-07-30,0,0,85851.25,42,6,67.9,48,0,2026-07-01,0.69,33371.68
+OPP-5343,ACC-1033,Global Manufacturing Corp 34,EMEA,Mid-Market,Healthcare,Outbound SDR,Qualification,80111.01,0,0,3,51,2026-10-26,2026-12-16,0,0,85586.13,25,7,100.0,9,1,2026-12-01,0.384,30762.63
+OPP-5329,ACC-1010,Global Logistics Corp 11,North America,Mid-Market,FinTech,Partner Referral,Prospecting,81935.76,0,0,3,77,2026-03-01,2026-05-17,0,0,75113.68,28,7,76.9,31,1,2026-05-01,0.371,30398.17
+OPP-5182,ACC-1047,Global SaaS Corp 48,EMEA,Mid-Market,FinTech,Customer Expansion,Negotiation,40263.62,0,0,5,110,2026-08-27,2026-12-15,0,0,45286.84,21,1,48.9,30,1,2026-12-01,0.753,30318.51
+OPP-5041,ACC-1052,Global Logistics Corp 53,LATAM,SMB,SaaS,Customer Expansion,Qualification,37184.74,0,0,6,55,2026-09-08,2026-11-02,0,0,32066.89,47,3,53.5,30,0,2026-11-01,0.808,30045.27
+OPP-5040,ACC-1061,Global FinTech Corp 62,EMEA,Mid-Market,SaaS,Customer Expansion,Qualification,40619.89,10,1,4,56,2026-05-09,2026-07-04,0,0,37294.66,-7,1,36.9,28,1,2026-07-01,0.73,29652.52
+OPP-5081,ACC-1019,Global FinTech Corp 20,North America,SMB,SaaS,Customer Expansion,Qualification,39974.4,0,1,4,28,2026-05-13,2026-06-10,0,0,16987.24,26,0,77.9,9,0,2026-06-01,0.74,29581.06
+OPP-5358,ACC-1050,Global Retail Corp 51,EMEA,Mid-Market,Retail,Executive Event,Qualification,49334.7,10,0,5,103,2026-03-23,2026-07-04,0,0,47154.46,61,1,63.6,20,0,2026-07-01,0.583,28762.13
+OPP-5156,ACC-1035,Global SaaS Corp 36,North America,SMB,FinTech,Customer Expansion,Negotiation,32416.01,0,0,6,102,2026-04-19,2026-07-30,0,0,16932.42,52,4,77.7,16,1,2026-07-01,0.838,27164.62
+OPP-5262,ACC-1117,Global Manufacturing Corp 118,APAC,Mid-Market,Logistics,Executive Event,Qualification,37303.7,0,1,3,104,2026-07-08,2026-10-20,0,0,64378.57,-19,2,63.2,20,1,2026-10-01,0.726,27082.49
+OPP-5096,ACC-1115,Global FinTech Corp 116,LATAM,Enterprise,FinTech,Partner Referral,Qualification,150359.58,15,1,1,98,2026-06-25,2026-10-01,0,0,223877.05,12,4,67.7,33,1,2026-10-01,0.178,26764.01
+OPP-5097,ACC-1061,Global FinTech Corp 62,EMEA,Mid-Market,SaaS,Customer Expansion,Negotiation,46273.3,5,1,3,30,2026-04-14,2026-05-14,0,0,37294.66,-7,1,36.9,28,1,2026-05-01,0.574,26560.87
+OPP-5024,ACC-1021,Global Manufacturing Corp 22,North America,Mid-Market,SaaS,Partner Referral,Negotiation,28797.26,0,0,7,50,2026-02-26,2026-04-17,0,0,76978.7,30,5,53.4,49,1,2026-04-01,0.918,26435.88
+OPP-5091,ACC-1054,Global Healthcare Corp 55,North America,Mid-Market,FinTech,Outbound SDR,Negotiation,49784.17,10,1,3,87,2026-02-14,2026-05-12,0,0,38189.41,19,6,64.2,51,1,2026-05-01,0.53,26385.61
+OPP-5020,ACC-1087,Global Manufacturing Corp 88,LATAM,Enterprise,Healthcare,Customer Expansion,Prospecting,39707.39,5,1,4,24,2026-03-29,2026-04-22,0,0,113504.85,39,4,67.4,29,0,2026-04-01,0.658,26127.46
+OPP-5381,ACC-1021,Global Manufacturing Corp 22,North America,Mid-Market,SaaS,Outbound SDR,Negotiation,72666.13,20,0,4,66,2026-08-03,2026-10-08,0,0,76978.7,30,5,53.4,49,1,2026-10-01,0.353,25651.14
+OPP-5250,ACC-1087,Global Manufacturing Corp 88,LATAM,Enterprise,Healthcare,Customer Expansion,Proposal,32256.44,10,1,5,38,2026-10-30,2026-12-07,0,0,113504.85,39,4,67.4,29,0,2026-12-01,0.788,25418.07
+OPP-5227,ACC-1019,Global FinTech Corp 20,North America,SMB,SaaS,Outbound SDR,Qualification,29707.84,5,1,5,41,2026-07-03,2026-08-13,0,0,16987.24,26,0,77.9,9,0,2026-08-01,0.846,25132.83
+OPP-5099,ACC-1087,Global Manufacturing Corp 88,LATAM,Enterprise,Healthcare,Partner Referral,Negotiation,132807.13,20,1,2,27,2026-10-03,2026-10-30,0,0,113504.85,39,4,67.4,29,0,2026-10-01,0.188,24967.74
+OPP-5283,ACC-1103,Global FinTech Corp 104,APAC,Enterprise,SaaS,Outbound SDR,Proposal,98406.23,10,1,2,43,2026-04-12,2026-05-25,0,0,230220.73,46,3,75.8,58,0,2026-05-01,0.251,24699.96
+OPP-5008,ACC-1100,Global Logistics Corp 101,EMEA,Enterprise,Healthcare,Inbound Web,Prospecting,46532.87,5,0,4,47,2026-07-15,2026-08-31,0,0,179888.16,20,1,62.0,4,0,2026-08-01,0.506,23545.63
+OPP-5053,ACC-1044,Global Retail Corp 45,North America,Mid-Market,Retail,Outbound SDR,Negotiation,44380.06,15,0,5,24,2026-08-27,2026-09-20,0,0,58055.45,35,2,42.1,24,0,2026-09-01,0.53,23521.43
+OPP-5248,ACC-1057,Global Manufacturing Corp 58,North America,Mid-Market,Retail,Executive Event,Qualification,31014.62,0,1,4,94,2026-07-22,2026-10-24,0,0,44322.76,55,6,100.0,14,1,2026-10-01,0.734,22764.73
+OPP-5137,ACC-1025,Global FinTech Corp 26,LATAM,Enterprise,SaaS,Outbound SDR,Proposal,28381.78,10,1,5,72,2026-10-05,2026-12-16,0,0,152008.86,47,2,81.7,51,1,2026-12-01,0.801,22733.81
+OPP-5409,ACC-1037,Global FinTech Corp 38,APAC,Enterprise,Logistics,Customer Expansion,Qualification,64386.29,5,1,2,77,2026-01-07,2026-03-25,0,0,234797.14,27,5,61.7,31,1,2026-03-01,0.347,22342.04
+OPP-5339,ACC-1075,Global Manufacturing Corp 76,EMEA,Enterprise,Retail,Partner Referral,Proposal,56137.89,20,0,4,65,2026-05-29,2026-08-02,0,0,216386.46,34,5,100.0,26,0,2026-08-01,0.392,22006.05
+OPP-5326,ACC-1029,Global SaaS Corp 30,APAC,Enterprise,SaaS,Outbound SDR,Qualification,47250.15,5,1,3,40,2026-08-06,2026-09-15,0,0,207894.87,37,3,48.8,57,1,2026-09-01,0.465,21971.32
+OPP-5186,ACC-1069,Global Manufacturing Corp 70,LATAM,Mid-Market,Logistics,Outbound SDR,Qualification,32112.81,10,0,6,23,2026-10-01,2026-10-24,0,0,96745.35,71,1,56.5,31,0,2026-10-01,0.672,21579.81
+OPP-5350,ACC-1050,Global Retail Corp 51,EMEA,Mid-Market,Retail,Outbound SDR,Proposal,32486.1,0,0,5,73,2026-07-18,2026-09-29,0,0,47154.46,61,1,63.6,20,0,2026-09-01,0.644,20921.05
+OPP-5309,ACC-1064,Global Logistics Corp 65,LATAM,SMB,Logistics,Partner Referral,Qualification,22990.06,0,0,7,28,2026-10-11,2026-11-08,0,0,28970.0,39,2,59.2,21,1,2026-11-01,0.906,20828.99
+OPP-5346,ACC-1060,Global Healthcare Corp 61,EMEA,Mid-Market,FinTech,Inbound Web,Prospecting,60557.64,10,0,4,19,2026-02-27,2026-03-18,0,0,67947.51,69,5,98.0,57,0,2026-03-01,0.34,20589.6
+OPP-5368,ACC-1007,Global FinTech Corp 8,North America,Enterprise,Retail,Inbound Web,Proposal,111469.22,0,1,1,70,2026-05-07,2026-07-16,0,0,97144.68,52,5,81.3,4,1,2026-07-01,0.183,20398.87
+OPP-5073,ACC-1063,Global Manufacturing Corp 64,North America,Mid-Market,Healthcare,Customer Expansion,Qualification,44137.29,5,1,3,70,2026-02-10,2026-04-21,0,0,34915.59,57,1,70.6,21,0,2026-04-01,0.455,20082.47
+OPP-5294,ACC-1053,Global SaaS Corp 54,North America,Mid-Market,Retail,Outbound SDR,Prospecting,30523.32,5,1,4,77,2026-04-14,2026-06-30,0,0,102863.02,53,2,63.8,49,0,2026-06-01,0.657,20053.82
+OPP-5251,ACC-1068,Global Retail Corp 69,APAC,Mid-Market,SaaS,Executive Event,Prospecting,38927.44,20,1,4,21,2026-09-27,2026-10-18,0,0,40236.34,49,1,65.1,43,0,2026-10-01,0.499,19424.79
+OPP-5387,ACC-1052,Global Logistics Corp 53,LATAM,SMB,SaaS,Partner Referral,Qualification,27476.75,15,0,6,35,2026-03-01,2026-04-05,0,0,32066.89,47,3,53.5,30,0,2026-04-01,0.701,19261.2
+OPP-5235,ACC-1021,Global Manufacturing Corp 22,North America,Mid-Market,SaaS,Partner Referral,Qualification,75018.12,10,0,3,55,2026-04-11,2026-06-05,0,0,76978.7,30,5,53.4,49,1,2026-06-01,0.254,19054.6
+OPP-5403,ACC-1109,Global FinTech Corp 110,EMEA,Enterprise,Retail,Inbound Web,Qualification,78801.49,5,1,1,86,2026-08-29,2026-11-23,0,0,194805.05,15,5,82.4,57,1,2026-11-01,0.239,18833.56
+OPP-5245,ACC-1015,Global Manufacturing Corp 16,LATAM,Enterprise,Retail,Inbound Web,Prospecting,71028.67,20,1,2,42,2026-05-29,2026-07-10,0,0,162706.89,13,8,80.9,17,1,2026-07-01,0.265,18822.6
+OPP-5198,ACC-1070,Global Logistics Corp 71,EMEA,Enterprise,Logistics,Executive Event,Negotiation,130900.74,10,0,3,23,2026-10-30,2026-11-22,0,0,89884.89,81,4,56.7,5,1,2026-11-01,0.143,18718.81
+OPP-5267,ACC-1073,Global FinTech Corp 74,North America,SMB,SaaS,Customer Expansion,Negotiation,26055.04,0,1,4,26,2026-10-09,2026-11-04,0,0,19332.16,47,2,97.0,55,0,2026-11-01,0.707,18420.91
+OPP-5169,ACC-1013,Global FinTech Corp 14,North America,SMB,SaaS,Executive Event,Negotiation,20193.04,10,1,6,85,2026-08-27,2026-11-20,0,0,30157.07,38,2,73.1,46,0,2026-11-01,0.908,18335.28
+OPP-5124,ACC-1022,Global Logistics Corp 23,North America,Enterprise,Healthcare,Executive Event,Qualification,70746.83,10,1,2,46,2026-03-05,2026-04-20,0,0,190431.46,49,2,86.4,19,0,2026-04-01,0.257,18181.94
+OPP-5050,ACC-1056,Global Retail Corp 57,North America,Enterprise,Manufacturing,Customer Expansion,Proposal,23302.57,0,1,4,100,2026-01-18,2026-04-28,0,0,241261.02,17,1,50.1,59,0,2026-04-01,0.78,18176.0
+OPP-5331,ACC-1058,Global Logistics Corp 59,APAC,Mid-Market,FinTech,Customer Expansion,Negotiation,29031.49,0,0,5,93,2026-01-08,2026-04-11,0,0,78964.0,68,6,48.1,33,0,2026-04-01,0.624,18115.65
+OPP-5192,ACC-1080,Global Retail Corp 81,North America,Mid-Market,Manufacturing,Executive Event,Qualification,69417.76,15,1,2,40,2026-05-12,2026-06-21,0,0,72548.56,33,1,90.8,44,0,2026-06-01,0.26,18048.62
+OPP-5313,ACC-1021,Global Manufacturing Corp 22,North America,Mid-Market,SaaS,Partner Referral,Qualification,44096.23,15,1,3,38,2026-09-01,2026-10-09,0,0,76978.7,30,5,53.4,49,1,2026-10-01,0.404,17814.88
+OPP-5166,ACC-1000,Global Healthcare Corp 1,LATAM,SMB,Manufacturing,Partner Referral,Proposal,25103.8,0,1,4,102,2026-05-20,2026-08-30,0,0,20279.77,58,4,73.7,24,0,2026-08-01,0.709,17798.59
+OPP-5187,ACC-1020,Global Retail Corp 21,North America,Mid-Market,FinTech,Customer Expansion,Negotiation,39283.67,15,0,5,31,2026-03-23,2026-04-23,0,0,102049.74,83,4,93.3,48,0,2026-04-01,0.451,17716.94
+OPP-5413,ACC-1105,Global Manufacturing Corp 106,North America,Enterprise,Manufacturing,Customer Expansion,Proposal,57592.92,5,0,3,113,2026-01-14,2026-05-07,0,0,159846.16,40,4,52.9,41,1,2026-05-01,0.304,17508.25
+OPP-5093,ACC-1091,Global FinTech Corp 92,LATAM,SMB,FinTech,Outbound SDR,Proposal,27567.81,0,1,3,103,2026-09-17,2026-12-29,0,0,29389.62,19,2,68.6,41,1,2026-12-01,0.634,17477.99
+OPP-5306,ACC-1073,Global FinTech Corp 74,North America,SMB,SaaS,Partner Referral,Prospecting,24297.77,0,0,5,77,2026-10-05,2026-12-21,0,0,19332.16,47,2,97.0,55,0,2026-12-01,0.716,17397.2
+OPP-5042,ACC-1102,Global Healthcare Corp 103,North America,Mid-Market,Logistics,Executive Event,Proposal,67569.53,20,1,3,24,2026-10-05,2026-10-29,0,0,87018.51,79,2,74.2,7,0,2026-10-01,0.248,16757.24
+OPP-5410,ACC-1001,Global FinTech Corp 2,North America,Mid-Market,Healthcare,Inbound Web,Prospecting,45548.06,20,0,4,103,2026-09-28,2027-01-09,0,0,92064.21,52,2,88.1,46,0,2027-01-01,0.359,16351.75
+OPP-5088,ACC-1080,Global Retail Corp 81,North America,Mid-Market,Manufacturing,Inbound Web,Proposal,46305.33,0,0,3,46,2026-08-04,2026-09-19,0,0,72548.56,33,1,90.8,44,0,2026-09-01,0.352,16299.48
+OPP-5361,ACC-1018,Global Healthcare Corp 19,EMEA,Mid-Market,Healthcare,Customer Expansion,Negotiation,39662.13,5,1,2,100,2026-06-13,2026-09-21,0,0,83120.67,15,4,66.3,30,1,2026-09-01,0.405,16063.16
+OPP-5037,ACC-1016,Global Logistics Corp 17,North America,Enterprise,Healthcare,Outbound SDR,Proposal,141820.48,10,1,1,83,2026-11-11,2027-02-02,0,0,108359.88,79,1,97.4,14,0,2027-02-01,0.113,16025.71
+OPP-5356,ACC-1077,Global SaaS Corp 78,North America,Enterprise,Retail,Customer Expansion,Prospecting,21853.33,15,0,6,30,2026-05-12,2026-06-11,0,0,104212.86,40,3,67.5,17,0,2026-06-01,0.728,15909.22
+OPP-5226,ACC-1078,Global Healthcare Corp 79,LATAM,Mid-Market,FinTech,Outbound SDR,Prospecting,30009.14,0,0,4,92,2026-11-07,2027-02-07,0,0,101569.53,43,2,70.5,52,0,2027-02-01,0.529,15874.84
+OPP-5417,ACC-1038,Global Retail Corp 39,North America,Mid-Market,Logistics,Inbound Web,Prospecting,52147.51,10,1,2,35,2026-04-23,2026-05-28,0,0,94038.72,28,2,86.9,37,0,2026-05-01,0.302,15748.55
+OPP-5119,ACC-1086,Global Retail Corp 87,North America,SMB,SaaS,Customer Expansion,Negotiation,23416.74,0,0,5,47,2026-11-16,2027-01-02,0,0,24250.51,41,5,52.2,6,1,2027-01-01,0.668,15642.38
+OPP-5030,ACC-1075,Global Manufacturing Corp 76,EMEA,Enterprise,Retail,Outbound SDR,Proposal,58548.59,0,1,1,119,2026-10-28,2027-02-24,0,0,216386.46,34,5,100.0,26,0,2027-02-01,0.266,15573.92
+OPP-5115,ACC-1069,Global Manufacturing Corp 70,LATAM,Mid-Market,Logistics,Outbound SDR,Qualification,23497.4,0,0,5,112,2026-09-26,2027-01-16,0,0,96745.35,71,1,56.5,31,0,2027-01-01,0.639,15014.84
+OPP-5337,ACC-1077,Global SaaS Corp 78,North America,Enterprise,Retail,Customer Expansion,Qualification,87028.46,0,1,1,16,2026-03-09,2026-03-25,0,0,104212.86,40,3,67.5,17,0,2026-03-01,0.171,14881.87
+OPP-5100,ACC-1027,Global Manufacturing Corp 28,EMEA,Mid-Market,Retail,Inbound Web,Proposal,40070.28,0,1,2,35,2026-03-01,2026-04-05,0,0,53345.85,33,3,87.8,24,0,2026-04-01,0.369,14785.93
+OPP-5172,ACC-1086,Global Retail Corp 87,North America,SMB,SaaS,Outbound SDR,Prospecting,17888.32,5,1,5,77,2026-03-04,2026-05-20,0,0,24250.51,41,5,52.2,6,1,2026-05-01,0.822,14704.2
+OPP-5160,ACC-1081,Global Manufacturing Corp 82,APAC,Mid-Market,Retail,Executive Event,Prospecting,81802.07,0,0,2,80,2026-06-09,2026-08-28,0,0,62977.91,44,3,70.4,18,1,2026-08-01,0.179,14642.57
+OPP-5261,ACC-1010,Global Logistics Corp 11,North America,Mid-Market,FinTech,Inbound Web,Prospecting,17922.9,10,1,5,36,2026-01-02,2026-02-07,0,0,75113.68,28,7,76.9,31,1,2026-02-01,0.816,14625.09
+OPP-5142,ACC-1051,Global Manufacturing Corp 52,EMEA,Enterprise,Manufacturing,Partner Referral,Proposal,67678.27,10,1,1,95,2026-04-15,2026-07-19,0,0,135375.85,22,10,100.0,34,1,2026-07-01,0.214,14483.15
+OPP-5404,ACC-1007,Global FinTech Corp 8,North America,Enterprise,Retail,Outbound SDR,Prospecting,43837.61,20,0,4,73,2026-05-24,2026-08-05,0,0,97144.68,52,5,81.3,4,1,2026-08-01,0.33,14466.41
+OPP-5300,ACC-1035,Global SaaS Corp 36,North America,SMB,FinTech,Executive Event,Negotiation,36711.39,10,0,4,50,2026-06-30,2026-08-19,0,0,16932.42,52,4,77.7,16,1,2026-08-01,0.391,14354.15
+OPP-5122,ACC-1070,Global Logistics Corp 71,EMEA,Enterprise,Logistics,Customer Expansion,Prospecting,118602.72,0,0,2,98,2026-07-29,2026-11-04,0,0,89884.89,81,4,56.7,5,1,2026-11-01,0.121,14350.93
+OPP-5121,ACC-1066,Global Healthcare Corp 67,APAC,Enterprise,Retail,Executive Event,Qualification,28118.27,0,1,2,64,2026-10-15,2026-12-18,0,0,106249.53,-7,4,88.9,12,1,2026-12-01,0.51,14340.32
+OPP-5360,ACC-1028,Global Logistics Corp 29,APAC,Mid-Market,Healthcare,Executive Event,Proposal,71524.03,15,0,3,67,2026-06-19,2026-08-25,0,0,100840.51,54,5,69.3,19,0,2026-08-01,0.194,13875.66
+OPP-5056,ACC-1010,Global Logistics Corp 11,North America,Mid-Market,FinTech,Customer Expansion,Qualification,54143.94,15,0,3,69,2026-01-24,2026-04-03,0,0,75113.68,28,7,76.9,31,1,2026-04-01,0.256,13860.85
+OPP-5223,ACC-1018,Global Healthcare Corp 19,EMEA,Mid-Market,Healthcare,Customer Expansion,Qualification,23397.77,0,1,3,27,2026-11-12,2026-12-09,0,0,83120.67,15,4,66.3,30,1,2026-12-01,0.585,13687.7
+OPP-5033,ACC-1041,Global SaaS Corp 42,North America,Enterprise,Manufacturing,Outbound SDR,Qualification,76638.07,10,1,2,14,2026-11-05,2026-11-19,0,0,135385.14,65,4,48.6,21,0,2026-11-01,0.178,13641.58
+OPP-5197,ACC-1063,Global Manufacturing Corp 64,North America,Mid-Market,Healthcare,Executive Event,Negotiation,79457.49,0,1,1,60,2026-08-04,2026-10-03,0,0,34915.59,57,1,70.6,21,0,2026-10-01,0.165,13110.49
+OPP-5352,ACC-1076,Global Logistics Corp 77,LATAM,SMB,Healthcare,Partner Referral,Qualification,21237.04,5,1,4,21,2026-08-14,2026-09-04,0,0,20901.03,61,2,79.4,22,0,2026-09-01,0.61,12954.59
+OPP-5078,ACC-1067,Global FinTech Corp 68,North America,SMB,FinTech,Partner Referral,Negotiation,13781.93,10,1,6,95,2026-04-07,2026-07-11,0,0,16292.09,35,5,84.2,15,0,2026-07-01,0.918,12651.81
+OPP-5302,ACC-1063,Global Manufacturing Corp 64,North America,Mid-Market,Healthcare,Customer Expansion,Qualification,64364.16,15,0,3,74,2026-07-15,2026-09-27,0,0,34915.59,57,1,70.6,21,0,2026-09-01,0.193,12422.28
+OPP-5018,ACC-1111,Global Manufacturing Corp 112,North America,Enterprise,Logistics,Outbound SDR,Proposal,127049.93,5,0,1,77,2026-11-04,2027-01-20,0,0,237709.16,19,3,67.4,25,0,2027-01-01,0.097,12323.84
+OPP-5109,ACC-1057,Global Manufacturing Corp 58,North America,Mid-Market,Retail,Executive Event,Negotiation,71037.99,0,1,1,26,2026-10-14,2026-11-09,0,0,44322.76,55,6,100.0,14,1,2026-11-01,0.172,12218.53
+OPP-5134,ACC-1017,Global SaaS Corp 18,North America,SMB,Healthcare,Executive Event,Qualification,23936.38,0,0,4,24,2026-04-02,2026-04-26,0,0,31791.45,41,1,96.5,41,0,2026-04-01,0.51,12207.55
+OPP-5320,ACC-1029,Global SaaS Corp 30,APAC,Enterprise,SaaS,Customer Expansion,Negotiation,107969.31,10,0,2,29,2026-03-30,2026-04-28,0,0,207894.87,37,3,48.8,57,1,2026-04-01,0.113,12200.53
+OPP-5025,ACC-1043,Global FinTech Corp 44,North America,Mid-Market,SaaS,Partner Referral,Negotiation,38384.68,20,1,3,88,2026-02-11,2026-05-10,0,0,70486.65,73,7,83.8,50,1,2026-05-01,0.316,12129.56
+OPP-5280,ACC-1108,Global Healthcare Corp 109,North America,Mid-Market,Logistics,Customer Expansion,Proposal,22572.83,10,1,3,92,2026-06-16,2026-09-16,0,0,59908.8,22,3,71.0,8,0,2026-09-01,0.535,12076.46
+OPP-5323,ACC-1013,Global FinTech Corp 14,North America,SMB,SaaS,Inbound Web,Qualification,33632.03,0,1,2,60,2026-09-19,2026-11-18,0,0,30157.07,38,2,73.1,46,0,2026-11-01,0.359,12073.9
+OPP-5282,ACC-1002,Global Retail Corp 3,LATAM,SMB,SaaS,Partner Referral,Negotiation,26338.39,10,0,4,45,2026-04-16,2026-05-31,0,0,30091.42,32,2,80.6,45,0,2026-05-01,0.449,11825.94
+OPP-5318,ACC-1029,Global SaaS Corp 30,APAC,Enterprise,SaaS,Partner Referral,Qualification,106323.12,15,1,1,40,2026-03-20,2026-04-29,0,0,207894.87,37,3,48.8,57,1,2026-04-01,0.111,11801.87
+OPP-5355,ACC-1019,Global FinTech Corp 20,North America,SMB,SaaS,Partner Referral,Negotiation,13007.8,20,1,6,28,2026-07-18,2026-08-15,0,0,16987.24,26,0,77.9,9,0,2026-08-01,0.873,11355.81
+OPP-5268,ACC-1033,Global Manufacturing Corp 34,EMEA,Mid-Market,Healthcare,Partner Referral,Prospecting,53029.15,10,1,1,99,2026-09-15,2026-12-23,0,0,85586.13,25,7,100.0,9,1,2026-12-01,0.211,11189.15
+OPP-5287,ACC-1062,Global Retail Corp 63,North America,Mid-Market,SaaS,Inbound Web,Qualification,62987.93,10,0,2,107,2026-05-21,2026-09-05,0,0,38346.85,19,1,58.4,20,1,2026-09-01,0.177,11148.86
+OPP-5393,ACC-1041,Global SaaS Corp 42,North America,Enterprise,Manufacturing,Customer Expansion,Negotiation,113391.59,5,0,2,22,2026-01-07,2026-01-29,0,0,135385.14,65,4,48.6,21,0,2026-01-01,0.096,10885.59
+OPP-5127,ACC-1084,Global Healthcare Corp 85,EMEA,Enterprise,Healthcare,Executive Event,Negotiation,134651.25,10,0,1,22,2026-08-29,2026-09-20,0,0,183468.48,16,1,87.9,21,0,2026-09-01,0.079,10637.45
+OPP-5203,ACC-1040,Global Logistics Corp 41,North America,Mid-Market,SaaS,Inbound Web,Negotiation,55310.59,0,1,1,78,2026-11-16,2027-02-02,0,0,74639.96,49,6,71.9,30,1,2027-02-01,0.19,10509.01
+OPP-5068,ACC-1029,Global SaaS Corp 30,APAC,Enterprise,SaaS,Executive Event,Negotiation,132044.17,0,0,1,30,2026-10-17,2026-11-16,0,0,207894.87,37,3,48.8,57,1,2026-11-01,0.076,10035.36
+OPP-5152,ACC-1059,Global SaaS Corp 60,APAC,Mid-Market,FinTech,Outbound SDR,Qualification,46758.74,5,0,2,87,2026-02-21,2026-05-19,0,0,80279.37,26,2,100.0,48,0,2026-05-01,0.212,9912.85
+OPP-5394,ACC-1095,Global SaaS Corp 96,North America,Mid-Market,Healthcare,Outbound SDR,Proposal,29864.1,5,1,2,68,2026-01-11,2026-03-20,0,0,50032.42,31,2,56.8,50,0,2026-03-01,0.328,9795.42
+OPP-5054,ACC-1100,Global Logistics Corp 101,EMEA,Enterprise,Healthcare,Outbound SDR,Proposal,37928.43,20,0,3,116,2026-09-17,2027-01-11,0,0,179888.16,20,1,62.0,4,0,2027-01-01,0.258,9785.53
+OPP-5405,ACC-1030,Global Healthcare Corp 31,North America,Mid-Market,Healthcare,Inbound Web,Qualification,35784.38,15,1,2,46,2026-08-08,2026-09-23,0,0,89270.64,26,3,79.0,35,0,2026-09-01,0.273,9769.14
+OPP-5131,ACC-1072,Global Healthcare Corp 73,North America,Mid-Market,Retail,Executive Event,Prospecting,14025.19,20,1,5,21,2026-04-06,2026-04-27,0,0,73326.44,49,7,64.8,26,1,2026-04-01,0.687,9635.31
+OPP-5106,ACC-1091,Global FinTech Corp 92,LATAM,SMB,FinTech,Inbound Web,Proposal,15833.9,5,1,3,101,2026-03-18,2026-06-27,0,0,29389.62,19,2,68.6,41,1,2026-06-01,0.592,9373.67
+OPP-5090,ACC-1042,Global Healthcare Corp 43,EMEA,Mid-Market,FinTech,Inbound Web,Negotiation,22205.95,0,0,4,43,2026-10-11,2026-11-23,0,0,67799.63,66,5,68.6,27,0,2026-11-01,0.421,9348.7
+OPP-5271,ACC-1021,Global Manufacturing Corp 22,North America,Mid-Market,SaaS,Partner Referral,Negotiation,18662.74,0,0,4,29,2026-06-04,2026-07-03,0,0,76978.7,30,5,53.4,49,1,2026-07-01,0.499,9312.71
+OPP-5022,ACC-1046,Global Logistics Corp 47,North America,Enterprise,SaaS,Inbound Web,Proposal,92271.83,5,0,2,54,2026-03-29,2026-05-22,0,0,232516.95,77,4,66.9,46,1,2026-05-01,0.1,9227.18
+OPP-5062,ACC-1052,Global Logistics Corp 53,LATAM,SMB,SaaS,Outbound SDR,Qualification,33147.55,5,1,2,49,2026-01-28,2026-03-18,0,0,32066.89,47,3,53.5,30,0,2026-03-01,0.272,9016.13
+OPP-5103,ACC-1066,Global Healthcare Corp 67,APAC,Enterprise,Retail,Executive Event,Qualification,36563.84,10,0,2,85,2026-02-09,2026-05-05,0,0,106249.53,-7,4,88.9,12,1,2026-05-01,0.241,8811.89
+OPP-5214,ACC-1017,Global SaaS Corp 18,North America,SMB,Healthcare,Inbound Web,Negotiation,11445.82,0,1,4,70,2026-05-09,2026-07-18,0,0,31791.45,41,1,96.5,41,0,2026-07-01,0.75,8584.36
+OPP-5118,ACC-1031,Global FinTech Corp 32,North America,Mid-Market,Retail,Outbound SDR,Proposal,64439.26,0,0,2,26,2026-03-01,2026-03-27,0,0,87969.07,51,3,48.7,40,1,2026-03-01,0.133,8570.42
+OPP-5059,ACC-1077,Global SaaS Corp 78,North America,Enterprise,Retail,Executive Event,Prospecting,60057.97,15,1,1,107,2026-10-02,2027-01-17,0,0,104212.86,40,3,67.5,17,0,2027-01-01,0.142,8528.23
+OPP-5123,ACC-1112,Global Logistics Corp 113,EMEA,Mid-Market,FinTech,Partner Referral,Negotiation,15329.12,5,1,3,63,2026-04-28,2026-06-30,0,0,74328.22,24,3,73.4,12,1,2026-06-01,0.553,8477.0
+OPP-5390,ACC-1040,Global Logistics Corp 41,North America,Mid-Market,SaaS,Outbound SDR,Qualification,75429.2,20,1,1,105,2026-09-03,2026-12-17,0,0,74639.96,49,6,71.9,30,1,2026-12-01,0.112,8448.07
+OPP-5378,ACC-1077,Global SaaS Corp 78,North America,Enterprise,Retail,Partner Referral,Negotiation,104241.8,0,0,1,33,2026-10-17,2026-11-19,0,0,104212.86,40,3,67.5,17,0,2026-11-01,0.081,8443.59
+OPP-5145,ACC-1101,Global SaaS Corp 102,APAC,SMB,Manufacturing,Outbound SDR,Prospecting,42422.99,0,1,1,46,2026-04-25,2026-06-10,0,0,14428.82,36,4,71.4,17,0,2026-06-01,0.198,8399.75
+OPP-5344,ACC-1074,Global Retail Corp 75,North America,Mid-Market,SaaS,Partner Referral,Qualification,12539.84,10,1,4,86,2026-08-12,2026-11-06,0,0,85851.25,42,6,67.9,48,0,2026-11-01,0.659,8263.75
+OPP-5113,ACC-1090,Global Healthcare Corp 91,North America,Mid-Market,SaaS,Outbound SDR,Negotiation,30025.71,5,0,3,19,2026-04-15,2026-05-04,0,0,65427.49,42,2,86.1,21,1,2026-05-01,0.27,8106.94
+OPP-5072,ACC-1009,Global Manufacturing Corp 10,North America,Enterprise,Healthcare,Executive Event,Negotiation,73425.3,0,0,1,75,2026-06-29,2026-09-12,0,0,107533.03,20,7,58.8,28,1,2026-09-01,0.11,8076.78
+OPP-5200,ACC-1063,Global Manufacturing Corp 64,North America,Mid-Market,Healthcare,Inbound Web,Prospecting,58442.92,10,1,1,97,2026-02-13,2026-05-21,0,0,34915.59,57,1,70.6,21,0,2026-05-01,0.137,8006.68
+OPP-5130,ACC-1085,Global FinTech Corp 86,North America,Mid-Market,Manufacturing,Partner Referral,Qualification,83413.64,0,0,1,43,2026-09-02,2026-10-15,0,0,62671.41,34,5,81.6,5,1,2026-10-01,0.095,7924.3
+OPP-5379,ACC-1098,Global Retail Corp 99,North America,Mid-Market,FinTech,Customer Expansion,Proposal,43846.5,20,0,3,18,2026-09-28,2026-10-16,0,0,82556.94,45,4,89.6,29,0,2026-10-01,0.176,7716.98
+OPP-5317,ACC-1081,Global Manufacturing Corp 82,APAC,Mid-Market,Retail,Outbound SDR,Qualification,27237.61,0,0,3,14,2026-04-02,2026-04-16,0,0,62977.91,44,3,70.4,18,1,2026-04-01,0.283,7708.24
+OPP-5211,ACC-1055,Global FinTech Corp 56,North America,Mid-Market,Logistics,Executive Event,Negotiation,45004.93,0,0,2,35,2026-07-31,2026-09-04,0,0,81939.2,52,5,100.0,36,0,2026-09-01,0.166,7470.82
+OPP-5307,ACC-1045,Global Manufacturing Corp 46,North America,Mid-Market,Logistics,Inbound Web,Negotiation,12031.9,10,0,4,65,2026-09-26,2026-11-30,0,0,43129.21,-20,7,72.6,32,1,2026-11-01,0.609,7327.43
+OPP-5396,ACC-1049,Global FinTech Corp 50,LATAM,Mid-Market,Healthcare,Outbound SDR,Prospecting,26290.75,15,0,4,86,2026-10-18,2027-01-12,0,0,88296.48,86,5,65.8,25,1,2027-01-01,0.278,7308.83
+OPP-5335,ACC-1102,Global Healthcare Corp 103,North America,Mid-Market,Logistics,Executive Event,Qualification,67341.89,5,0,2,73,2026-11-04,2027-01-16,0,0,87018.51,79,2,74.2,7,0,2027-01-01,0.108,7272.92
+OPP-5117,ACC-1001,Global FinTech Corp 2,North America,Mid-Market,Healthcare,Partner Referral,Negotiation,60320.46,15,1,1,45,2026-01-22,2026-03-08,0,0,92064.21,52,2,88.1,46,0,2026-03-01,0.115,6936.85
+OPP-5185,ACC-1037,Global FinTech Corp 38,APAC,Enterprise,Logistics,Outbound SDR,Negotiation,127808.53,15,0,1,26,2026-07-06,2026-08-01,0,0,234797.14,27,5,61.7,31,1,2026-08-01,0.054,6901.66
+OPP-5210,ACC-1086,Global Retail Corp 87,North America,SMB,SaaS,Outbound SDR,Proposal,35841.92,20,1,2,43,2026-05-01,2026-06-13,0,0,24250.51,41,5,52.2,6,1,2026-06-01,0.188,6738.28
+OPP-5043,ACC-1012,Global Healthcare Corp 13,North America,SMB,SaaS,Customer Expansion,Negotiation,25100.54,10,0,4,20,2026-08-22,2026-09-11,0,0,12586.97,85,4,61.0,28,0,2026-09-01,0.268,6726.94
+OPP-5176,ACC-1110,Global Retail Corp 111,North America,SMB,Manufacturing,Executive Event,Negotiation,15527.0,15,0,4,47,2026-09-20,2026-11-06,0,0,14479.37,17,4,61.3,21,1,2026-11-01,0.431,6692.14
+OPP-5277,ACC-1011,Global SaaS Corp 12,EMEA,Enterprise,Healthcare,Inbound Web,Proposal,76839.93,10,0,1,48,2026-01-28,2026-03-17,0,0,104992.12,15,3,84.2,57,1,2026-03-01,0.087,6685.07
+OPP-5107,ACC-1117,Global Manufacturing Corp 118,APAC,Mid-Market,Logistics,Inbound Web,Proposal,12682.81,20,1,3,48,2026-04-19,2026-06-06,0,0,64378.57,-19,2,63.2,20,1,2026-06-01,0.527,6683.84
+OPP-5359,ACC-1089,Global SaaS Corp 90,North America,Mid-Market,FinTech,Inbound Web,Proposal,25165.86,10,1,2,106,2026-04-10,2026-07-25,0,0,80735.7,61,6,76.1,39,1,2026-07-01,0.262,6593.46
+OPP-5083,ACC-1022,Global Logistics Corp 23,North America,Enterprise,Healthcare,Customer Expansion,Prospecting,100716.39,5,0,1,21,2026-06-26,2026-07-17,0,0,190431.46,49,2,86.4,19,0,2026-07-01,0.065,6546.57
+OPP-5098,ACC-1005,Global SaaS Corp 6,APAC,SMB,SaaS,Customer Expansion,Proposal,24165.13,5,0,3,14,2026-01-30,2026-02-13,0,0,27663.75,31,2,60.1,35,0,2026-02-01,0.27,6524.59
+OPP-5108,ACC-1042,Global Healthcare Corp 43,EMEA,Mid-Market,FinTech,Outbound SDR,Negotiation,34299.24,15,0,3,98,2026-10-25,2027-01-31,0,0,67799.63,66,5,68.6,27,0,2027-01-01,0.189,6482.56
+OPP-5365,ACC-1048,Global Healthcare Corp 49,APAC,Mid-Market,SaaS,Inbound Web,Prospecting,24668.63,0,1,1,52,2026-06-09,2026-07-31,0,0,40654.43,4,5,57.9,22,1,2026-07-01,0.259,6389.18
+OPP-5089,ACC-1003,Global Manufacturing Corp 4,North America,Mid-Market,Manufacturing,Customer Expansion,Negotiation,44145.3,0,0,2,47,2026-09-28,2026-11-14,0,0,60584.0,55,1,60.6,41,0,2026-11-01,0.143,6312.78
+OPP-5129,ACC-1058,Global Logistics Corp 59,APAC,Mid-Market,FinTech,Partner Referral,Qualification,63372.19,15,1,1,109,2026-05-15,2026-09-01,0,0,78964.0,68,6,48.1,33,0,2026-09-01,0.099,6273.85
+OPP-5279,ACC-1083,Global SaaS Corp 84,LATAM,SMB,Healthcare,Partner Referral,Qualification,18522.91,0,0,3,61,2026-01-09,2026-03-11,0,0,27590.95,38,4,74.1,30,0,2026-03-01,0.335,6205.17
+OPP-5407,ACC-1047,Global SaaS Corp 48,EMEA,Mid-Market,FinTech,Inbound Web,Prospecting,39507.71,10,0,2,73,2026-09-05,2026-11-17,0,0,45286.84,21,1,48.9,30,1,2026-11-01,0.154,6084.19
+OPP-5038,ACC-1116,Global Retail Corp 117,LATAM,SMB,FinTech,Partner Referral,Negotiation,12323.77,10,0,4,27,2026-02-01,2026-02-28,0,0,29281.87,16,3,83.8,35,0,2026-02-01,0.487,6001.68
+OPP-5336,ACC-1079,Global FinTech Corp 80,APAC,SMB,Retail,Customer Expansion,Qualification,14924.9,5,0,3,91,2026-07-05,2026-10-04,0,0,32019.12,16,1,93.9,8,0,2026-10-01,0.398,5940.11
+OPP-5147,ACC-1063,Global Manufacturing Corp 64,North America,Mid-Market,Healthcare,Partner Referral,Proposal,80416.24,5,0,1,106,2026-06-27,2026-10-11,0,0,34915.59,57,1,70.6,21,0,2026-10-01,0.072,5789.97
+OPP-5265,ACC-1061,Global FinTech Corp 62,EMEA,Mid-Market,SaaS,Customer Expansion,Qualification,32079.39,15,1,1,61,2026-02-22,2026-04-24,0,0,37294.66,-7,1,36.9,28,1,2026-04-01,0.18,5774.29
+OPP-5330,ACC-1028,Global Logistics Corp 29,APAC,Mid-Market,Healthcare,Outbound SDR,Prospecting,66970.7,0,0,1,97,2026-07-12,2026-10-17,0,0,100840.51,54,5,69.3,19,0,2026-10-01,0.086,5759.48
+OPP-5325,ACC-1060,Global Healthcare Corp 61,EMEA,Mid-Market,FinTech,Customer Expansion,Proposal,15079.62,15,1,3,85,2026-02-20,2026-05-16,0,0,67947.51,69,5,98.0,57,0,2026-05-01,0.38,5730.26
+OPP-5296,ACC-1097,Global FinTech Corp 98,EMEA,Enterprise,Healthcare,Inbound Web,Prospecting,150786.98,15,0,1,17,2026-06-28,2026-07-15,0,0,111011.57,51,3,49.3,27,1,2026-07-01,0.038,5729.91
+OPP-5353,ACC-1053,Global SaaS Corp 54,North America,Mid-Market,Retail,Customer Expansion,Qualification,43483.97,5,0,2,54,2026-07-13,2026-09-05,0,0,102863.02,53,2,63.8,49,0,2026-09-01,0.13,5652.92
+OPP-5035,ACC-1025,Global FinTech Corp 26,LATAM,Enterprise,SaaS,Customer Expansion,Negotiation,31024.78,5,1,1,91,2026-03-08,2026-06-07,0,0,152008.86,47,2,81.7,51,1,2026-06-01,0.182,5646.51
+OPP-5347,ACC-1112,Global Logistics Corp 113,EMEA,Mid-Market,FinTech,Outbound SDR,Qualification,15401.15,5,0,3,107,2026-07-01,2026-10-16,0,0,74328.22,24,3,73.4,12,1,2026-10-01,0.366,5636.82
+OPP-5036,ACC-1028,Global Logistics Corp 29,APAC,Mid-Market,Healthcare,Outbound SDR,Qualification,46612.46,10,0,2,73,2026-03-02,2026-05-14,0,0,100840.51,54,5,69.3,19,0,2026-05-01,0.119,5546.88
+OPP-5199,ACC-1026,Global Retail Corp 27,North America,SMB,SaaS,Executive Event,Prospecting,18648.99,0,0,3,37,2026-10-11,2026-11-17,0,0,28123.76,47,3,76.4,29,0,2026-11-01,0.297,5538.75
+OPP-5075,ACC-1110,Global Retail Corp 111,North America,SMB,Manufacturing,Customer Expansion,Prospecting,11204.08,5,0,4,16,2026-07-06,2026-07-22,0,0,14479.37,17,4,61.3,21,1,2026-07-01,0.493,5523.61
+OPP-5213,ACC-1090,Global Healthcare Corp 91,North America,Mid-Market,SaaS,Inbound Web,Negotiation,29441.25,0,1,1,15,2026-07-18,2026-08-02,0,0,65427.49,42,2,86.1,21,1,2026-08-01,0.183,5387.75
+OPP-5057,ACC-1036,Global Healthcare Corp 37,APAC,SMB,Logistics,Executive Event,Negotiation,22110.12,0,1,1,113,2026-07-24,2026-11-14,0,0,15081.21,33,1,72.1,37,1,2026-11-01,0.243,5372.76
+OPP-5077,ACC-1081,Global Manufacturing Corp 82,APAC,Mid-Market,Retail,Executive Event,Qualification,64943.82,5,0,1,99,2026-02-18,2026-05-28,0,0,62977.91,44,3,70.4,18,1,2026-05-01,0.082,5325.39
+OPP-5027,ACC-1060,Global Healthcare Corp 61,EMEA,Mid-Market,FinTech,Inbound Web,Negotiation,11980.67,5,0,4,94,2026-09-11,2026-12-14,0,0,67947.51,69,5,98.0,57,0,2026-12-01,0.443,5307.44
+OPP-5269,ACC-1035,Global SaaS Corp 36,North America,SMB,FinTech,Partner Referral,Negotiation,13918.77,20,1,3,103,2026-01-23,2026-05-06,0,0,16932.42,52,4,77.7,16,1,2026-05-01,0.379,5275.21
+OPP-5234,ACC-1029,Global SaaS Corp 30,APAC,Enterprise,SaaS,Partner Referral,Proposal,71423.62,5,0,1,60,2026-01-30,2026-03-31,0,0,207894.87,37,3,48.8,57,1,2026-03-01,0.072,5142.5
+OPP-5212,ACC-1062,Global Retail Corp 63,North America,Mid-Market,SaaS,Inbound Web,Proposal,41459.98,0,0,1,102,2026-02-03,2026-05-16,0,0,38346.85,19,1,58.4,20,1,2026-05-01,0.122,5058.12
+OPP-5080,ACC-1005,Global SaaS Corp 6,APAC,SMB,SaaS,Executive Event,Negotiation,14571.89,5,1,2,79,2026-02-02,2026-04-22,0,0,27663.75,31,2,60.1,35,0,2026-04-01,0.34,4954.44
+OPP-5162,ACC-1030,Global Healthcare Corp 31,North America,Mid-Market,Healthcare,Customer Expansion,Qualification,21693.67,0,1,1,47,2026-01-31,2026-03-19,0,0,89270.64,26,3,79.0,35,0,2026-03-01,0.226,4902.77
+OPP-5116,ACC-1019,Global FinTech Corp 20,North America,SMB,SaaS,Outbound SDR,Prospecting,32330.86,15,1,1,51,2026-10-25,2026-12-15,0,0,16987.24,26,0,77.9,9,0,2026-12-01,0.148,4784.97
+OPP-5371,ACC-1044,Global Retail Corp 45,North America,Mid-Market,Retail,Outbound SDR,Negotiation,28296.66,0,1,1,19,2026-01-28,2026-02-16,0,0,58055.45,35,2,42.1,24,0,2026-02-01,0.168,4753.84
+OPP-5369,ACC-1050,Global Retail Corp 51,EMEA,Mid-Market,Retail,Outbound SDR,Qualification,21507.66,5,0,3,34,2026-06-09,2026-07-13,0,0,47154.46,61,1,63.6,20,0,2026-07-01,0.219,4710.18
+OPP-5351,ACC-1091,Global FinTech Corp 92,LATAM,SMB,FinTech,Executive Event,Proposal,29405.79,10,0,2,51,2026-09-12,2026-11-02,0,0,29389.62,19,2,68.6,41,1,2026-11-01,0.16,4704.93
+OPP-5340,ACC-1057,Global Manufacturing Corp 58,North America,Mid-Market,Retail,Partner Referral,Prospecting,15163.55,0,0,3,47,2026-04-15,2026-06-01,0,0,44322.76,55,6,100.0,14,1,2026-06-01,0.307,4655.21
+OPP-5299,ACC-1095,Global SaaS Corp 96,North America,Mid-Market,Healthcare,Outbound SDR,Proposal,43095.46,20,0,2,53,2026-06-26,2026-08-18,0,0,50032.42,31,2,56.8,50,0,2026-08-01,0.1,4309.55
+OPP-5055,ACC-1099,Global Manufacturing Corp 100,North America,Enterprise,Manufacturing,Partner Referral,Qualification,31152.18,20,1,1,44,2026-04-17,2026-05-31,0,0,203974.01,17,7,70.2,53,1,2026-05-01,0.133,4143.24
+OPP-5349,ACC-1065,Global SaaS Corp 66,North America,Enterprise,Healthcare,Partner Referral,Negotiation,62737.42,5,0,1,44,2026-08-20,2026-10-03,0,0,167173.91,51,1,71.0,3,0,2026-10-01,0.065,4077.93
+OPP-5276,ACC-1096,Global Healthcare Corp 97,LATAM,SMB,SaaS,Executive Event,Negotiation,16302.26,0,1,1,97,2026-10-27,2027-02-01,0,0,13299.21,36,2,95.1,56,0,2027-02-01,0.247,4026.66
+OPP-5244,ACC-1055,Global FinTech Corp 56,North America,Mid-Market,Logistics,Customer Expansion,Negotiation,76149.29,20,0,1,98,2026-05-26,2026-09-01,0,0,81939.2,52,5,100.0,36,0,2026-09-01,0.052,3959.76
+OPP-5051,ACC-1043,Global FinTech Corp 44,North America,Mid-Market,SaaS,Customer Expansion,Qualification,66531.28,5,0,1,69,2026-08-28,2026-11-05,0,0,70486.65,73,7,83.8,50,1,2026-11-01,0.058,3858.81
+OPP-5183,ACC-1037,Global FinTech Corp 38,APAC,Enterprise,Logistics,Partner Referral,Proposal,51866.28,15,0,1,110,2026-09-27,2027-01-15,0,0,234797.14,27,5,61.7,31,1,2027-01-01,0.072,3734.37
+OPP-5380,ACC-1090,Global Healthcare Corp 91,North America,Mid-Market,SaaS,Partner Referral,Qualification,30601.27,20,1,1,84,2026-06-03,2026-08-26,0,0,65427.49,42,2,86.1,21,1,2026-08-01,0.122,3733.35
+OPP-5364,ACC-1094,Global Logistics Corp 95,EMEA,SMB,FinTech,Inbound Web,Negotiation,23966.34,10,1,1,88,2026-07-07,2026-10-03,0,0,29015.77,51,5,76.4,17,1,2026-10-01,0.147,3523.05
+OPP-5015,ACC-1110,Global Retail Corp 111,North America,SMB,Manufacturing,Outbound SDR,Prospecting,13914.6,20,0,3,91,2026-05-15,2026-08-14,0,0,14479.37,17,4,61.3,21,1,2026-08-01,0.251,3492.56
+OPP-5308,ACC-1035,Global SaaS Corp 36,North America,SMB,FinTech,Outbound SDR,Qualification,11168.51,5,1,2,89,2026-09-12,2026-12-10,0,0,16932.42,52,4,77.7,16,1,2026-12-01,0.31,3462.24
+OPP-5292,ACC-1013,Global FinTech Corp 14,North America,SMB,SaaS,Outbound SDR,Qualification,8625.53,15,0,4,51,2026-05-09,2026-06-29,0,0,30157.07,38,2,73.1,46,0,2026-06-01,0.387,3338.08
+OPP-5249,ACC-1096,Global Healthcare Corp 97,LATAM,SMB,SaaS,Inbound Web,Negotiation,12608.83,10,0,3,20,2026-04-17,2026-05-07,0,0,13299.21,36,2,95.1,56,0,2026-05-01,0.26,3278.3
+OPP-5014,ACC-1070,Global Logistics Corp 71,EMEA,Enterprise,Logistics,Outbound SDR,Negotiation,77189.44,5,0,1,17,2026-06-09,2026-06-26,0,0,89884.89,81,4,56.7,5,1,2026-06-01,0.04,3087.58
+OPP-5373,ACC-1000,Global Healthcare Corp 1,LATAM,SMB,Manufacturing,Inbound Web,Prospecting,22326.72,10,1,1,84,2026-03-18,2026-06-10,0,0,20279.77,58,4,73.7,24,0,2026-06-01,0.134,2991.78
+OPP-5384,ACC-1072,Global Healthcare Corp 73,North America,Mid-Market,Retail,Inbound Web,Qualification,41172.88,0,0,1,24,2026-05-15,2026-06-08,0,0,73326.44,49,7,64.8,26,1,2026-06-01,0.072,2964.45
+OPP-5079,ACC-1043,Global FinTech Corp 44,North America,Mid-Market,SaaS,Executive Event,Negotiation,56397.19,10,0,1,71,2026-01-06,2026-03-18,0,0,70486.65,73,7,83.8,50,1,2026-03-01,0.049,2763.46
+OPP-5295,ACC-1012,Global Healthcare Corp 13,North America,SMB,SaaS,Executive Event,Proposal,33657.03,10,1,1,16,2026-10-09,2026-10-25,0,0,12586.97,85,4,61.0,28,0,2026-10-01,0.078,2625.25
+OPP-5406,ACC-1085,Global FinTech Corp 86,North America,Mid-Market,Manufacturing,Outbound SDR,Qualification,29906.81,10,0,1,116,2026-07-13,2026-11-06,0,0,62671.41,34,5,81.6,5,1,2026-11-01,0.087,2601.89
+OPP-5148,ACC-1023,Global SaaS Corp 24,North America,Enterprise,Logistics,Inbound Web,Negotiation,50634.02,20,0,1,50,2026-06-21,2026-08-10,0,0,90679.75,36,1,81.5,25,0,2026-08-01,0.05,2531.7
+OPP-5101,ACC-1060,Global Healthcare Corp 61,EMEA,Mid-Market,FinTech,Partner Referral,Qualification,36859.89,5,0,1,67,2026-08-04,2026-10-10,0,0,67947.51,69,5,98.0,57,0,2026-10-01,0.064,2359.03
+OPP-5414,ACC-1015,Global Manufacturing Corp 16,LATAM,Enterprise,Retail,Customer Expansion,Qualification,39953.18,20,0,1,18,2026-07-16,2026-08-03,0,0,162706.89,13,8,80.9,17,1,2026-08-01,0.059,2357.24
+OPP-5167,ACC-1073,Global FinTech Corp 74,North America,SMB,SaaS,Outbound SDR,Proposal,24048.12,0,0,1,72,2026-04-13,2026-06-24,0,0,19332.16,47,2,97.0,55,0,2026-06-01,0.098,2356.72
+OPP-5201,ACC-1028,Global Logistics Corp 29,APAC,Mid-Market,Healthcare,Customer Expansion,Negotiation,39590.44,10,0,1,75,2026-08-08,2026-10-22,0,0,100840.51,54,5,69.3,19,0,2026-10-01,0.059,2335.84
+OPP-5376,ACC-1030,Global Healthcare Corp 31,North America,Mid-Market,Healthcare,Outbound SDR,Qualification,17354.01,0,0,1,100,2026-06-25,2026-10-03,0,0,89270.64,26,3,79.0,35,0,2026-10-01,0.123,2134.54
+OPP-5063,ACC-1004,Global Logistics Corp 5,EMEA,SMB,Logistics,Outbound SDR,Negotiation,28546.52,5,0,1,71,2026-09-01,2026-11-11,0,0,25925.73,53,5,84.9,47,1,2026-11-01,0.074,2112.44
+OPP-5338,ACC-1103,Global FinTech Corp 104,APAC,Enterprise,SaaS,Partner Referral,Proposal,30469.2,10,0,1,75,2026-10-08,2026-12-22,0,0,230220.73,46,3,75.8,58,0,2026-12-01,0.066,2010.97
+OPP-5225,ACC-1095,Global SaaS Corp 96,North America,Mid-Market,Healthcare,Inbound Web,Proposal,11682.14,10,1,1,86,2026-06-15,2026-09-09,0,0,50032.42,31,2,56.8,50,0,2026-09-01,0.166,1939.24
+OPP-5231,ACC-1098,Global Retail Corp 99,North America,Mid-Market,FinTech,Customer Expansion,Qualification,18126.56,0,0,1,104,2026-07-29,2026-11-10,0,0,82556.94,45,4,89.6,29,0,2026-11-01,0.106,1921.42
+OPP-5114,ACC-1073,Global FinTech Corp 74,North America,SMB,SaaS,Customer Expansion,Proposal,14988.56,20,0,2,65,2026-07-01,2026-09-04,0,0,19332.16,47,2,97.0,55,0,2026-09-01,0.104,1558.81
+OPP-5257,ACC-1083,Global SaaS Corp 84,LATAM,SMB,Healthcare,Customer Expansion,Negotiation,15011.3,0,0,1,80,2026-01-02,2026-03-23,0,0,27590.95,38,4,74.1,30,0,2026-03-01,0.101,1516.14
+OPP-5415,ACC-1108,Global Healthcare Corp 109,North America,Mid-Market,Logistics,Inbound Web,Prospecting,16396.65,5,0,1,41,2026-07-13,2026-08-23,0,0,59908.8,22,3,71.0,8,0,2026-08-01,0.09,1475.7
+OPP-5272,ACC-1012,Global Healthcare Corp 13,North America,SMB,SaaS,Executive Event,Qualification,28873.6,5,0,1,102,2026-01-31,2026-05-13,0,0,12586.97,85,4,61.0,28,0,2026-05-01,0.051,1472.55
+OPP-5058,ACC-1050,Global Retail Corp 51,EMEA,Mid-Market,Retail,Inbound Web,Qualification,29202.51,10,0,1,58,2026-09-12,2026-11-09,0,0,47154.46,61,1,63.6,20,0,2026-11-01,0.05,1460.13
+OPP-5013,ACC-1019,Global FinTech Corp 20,North America,SMB,SaaS,Executive Event,Qualification,11707.41,0,0,1,95,2026-05-20,2026-08-23,0,0,16987.24,26,0,77.9,9,0,2026-08-01,0.121,1416.6
+OPP-5204,ACC-1068,Global Retail Corp 69,APAC,Mid-Market,SaaS,Inbound Web,Qualification,14158.83,0,0,1,109,2026-08-22,2026-12-09,0,0,40236.34,49,1,65.1,43,0,2026-12-01,0.094,1330.93
+OPP-5357,ACC-1056,Global Retail Corp 57,North America,Enterprise,Manufacturing,Customer Expansion,Negotiation,24421.61,20,0,1,44,2026-08-17,2026-09-30,0,0,241261.02,17,1,50.1,59,0,2026-09-01,0.054,1318.77
+OPP-5052,ACC-1049,Global FinTech Corp 50,LATAM,Mid-Market,Healthcare,Partner Referral,Qualification,12830.51,10,0,2,98,2026-09-07,2026-12-14,0,0,88296.48,86,5,65.8,25,1,2026-12-01,0.091,1167.58
+OPP-5149,ACC-1091,Global FinTech Corp 92,LATAM,SMB,FinTech,Executive Event,Qualification,9020.51,0,0,1,93,2026-02-09,2026-05-13,0,0,29389.62,19,2,68.6,41,1,2026-05-01,0.125,1127.56
+OPP-5370,ACC-1086,Global Retail Corp 87,North America,SMB,SaaS,Partner Referral,Prospecting,7445.81,10,1,1,80,2026-03-05,2026-05-24,0,0,24250.51,41,5,52.2,6,1,2026-05-01,0.146,1087.09
+OPP-5175,ACC-1058,Global Logistics Corp 59,APAC,Mid-Market,FinTech,Executive Event,Qualification,28171.65,15,0,1,62,2026-01-11,2026-03-14,0,0,78964.0,68,6,48.1,33,0,2026-03-01,0.037,1042.35
+OPP-5007,ACC-1033,Global Manufacturing Corp 34,EMEA,Mid-Market,Healthcare,Inbound Web,Proposal,16584.48,20,0,1,26,2026-04-26,2026-05-22,0,0,85586.13,25,7,100.0,9,1,2026-05-01,0.058,961.9
+OPP-5275,ACC-1010,Global Logistics Corp 11,North America,Mid-Market,FinTech,Inbound Web,Prospecting,12704.97,20,0,1,111,2026-08-18,2026-12-07,0,0,75113.68,28,7,76.9,31,1,2026-12-01,0.066,838.53

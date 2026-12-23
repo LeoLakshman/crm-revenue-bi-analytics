@@ -1,0 +1,9 @@
+[project]
+name = "crm-revenue-bi-analytics"
+version = "1.0.0"
+description = "Salesforce CRM & Multi-Cloud Revenue Intelligence Hub (Salesforce, SQL/SSMS, dbt, R/Python Propensity Modeling, Excel Exports, Power BI/Looker-style BI)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
